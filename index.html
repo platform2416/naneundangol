@@ -81,25 +81,26 @@ button{font-family:inherit}
 .hero{position:relative;min-height:100vh;min-height:100svh;overflow:hidden;display:flex;isolation:isolate;padding:0 20px}
 @media (min-width:760px){.hero{padding:0 36px}}
 .hero-fx{position:absolute;inset:0;z-index:-1;overflow:hidden;pointer-events:none;background:#06060A}
-.aurora{position:absolute;inset:-12%;filter:blur(30px) saturate(160%)}
-.aurora i{position:absolute;display:block;border-radius:50%;mix-blend-mode:screen;will-change:transform}
-.a1{width:640px;height:640px;left:-170px;top:-230px;background:radial-gradient(circle,rgba(255,186,88,1) 0%,rgba(255,140,76,.56) 34%,transparent 68%);animation:a1 17s ease-in-out infinite alternate}
-.a2{width:600px;height:600px;right:-190px;top:-170px;background:radial-gradient(circle,rgba(240,140,230,.95) 0%,rgba(146,120,255,.5) 40%,transparent 68%);animation:a2 20s ease-in-out infinite alternate}
-.a3{width:620px;height:620px;left:10px;bottom:-190px;background:radial-gradient(circle,rgba(88,196,255,.82) 0%,rgba(104,235,222,.44) 40%,transparent 68%);animation:a3 23s ease-in-out infinite alternate}
-.a4{width:420px;height:420px;right:-50px;bottom:-40px;background:radial-gradient(circle,rgba(255,204,104,.94) 0%,rgba(255,148,106,.5) 42%,transparent 70%);animation:a4 19s ease-in-out infinite alternate}
-.a5{width:420px;height:420px;left:24%;top:18%;background:radial-gradient(circle,rgba(216,224,255,.46) 0%,rgba(255,176,208,.3) 46%,transparent 72%);animation:a5 14s ease-in-out infinite alternate}
+.aurora{position:absolute;inset:-18%;filter:blur(26px) saturate(180%)}
+.aurora i{position:absolute;display:block;border-radius:50%;mix-blend-mode:screen;will-change:transform,opacity}
+.a1{width:680px;height:560px;left:-190px;top:-230px;background:radial-gradient(ellipse at center,rgba(255,186,88,1) 0%,rgba(255,140,76,.58) 36%,transparent 70%);animation:a1 7s ease-in-out infinite alternate}
+.a2{width:700px;height:540px;right:-200px;top:-170px;background:radial-gradient(ellipse at center,rgba(240,140,230,.95) 0%,rgba(146,120,255,.52) 40%,transparent 70%);animation:a2 8.5s ease-in-out infinite alternate}
+.a3{width:580px;height:700px;left:0;bottom:-200px;background:radial-gradient(ellipse at center,rgba(88,196,255,.85) 0%,rgba(104,235,222,.48) 42%,transparent 70%);animation:a3 9s ease-in-out infinite alternate}
+.a4{width:520px;height:420px;right:-60px;bottom:-50px;background:radial-gradient(ellipse at center,rgba(255,204,104,.96) 0%,rgba(255,148,106,.52) 44%,transparent 72%);animation:a4 6.5s ease-in-out infinite alternate}
+.a5{width:540px;height:420px;left:22%;top:16%;background:radial-gradient(ellipse at center,rgba(216,224,255,.52) 0%,rgba(255,176,208,.34) 46%,transparent 72%);animation:a5 7.5s ease-in-out infinite alternate}
 @media (min-width:760px){
-  .a1{width:1100px;height:1100px;left:-280px;top:-420px}
-  .a2{width:1000px;height:1000px;right:-260px;top:-320px}
-  .a3{width:1050px;height:1050px;left:6%;bottom:-420px}
-  .a4{width:700px;height:700px;right:-40px;bottom:-160px}
-  .a5{width:700px;height:700px;left:26%;top:12%}
+  .aurora{filter:blur(40px) saturate(175%)}
+  .a1{width:1100px;height:900px;left:-280px;top:-420px}
+  .a2{width:1050px;height:820px;right:-260px;top:-320px}
+  .a3{width:920px;height:1100px;left:6%;bottom:-420px}
+  .a4{width:760px;height:620px;right:-40px;bottom:-160px}
+  .a5{width:760px;height:600px;left:26%;top:12%}
 }
-@keyframes a1{from{transform:translate3d(0,0,0) scale(1.06)}to{transform:translate3d(8vw,7vh,0) scale(1.18)}}
-@keyframes a2{from{transform:translate3d(0,0,0) scale(1.1)}to{transform:translate3d(-8vw,8vh,0) scale(.96)}}
-@keyframes a3{from{transform:translate3d(0,0,0) scale(1.02)}to{transform:translate3d(8vw,-7vh,0) scale(1.16)}}
-@keyframes a4{from{transform:translate3d(0,0,0) scale(1.04)}to{transform:translate3d(-8vw,-6vh,0) scale(1.2)}}
-@keyframes a5{from{transform:translate3d(-4vw,3vh,0) scale(1.04)}to{transform:translate3d(6vw,-5vh,0) scale(1.18)}}
+@keyframes a1{0%{transform:translate3d(-5vw,-4vh,0) rotate(-6deg) scale(.94);opacity:.82}100%{transform:translate3d(15vw,13vh,0) rotate(34deg) scale(1.42);opacity:1}}
+@keyframes a2{0%{transform:translate3d(5vw,3vh,0) rotate(4deg) scale(1.36);opacity:.82}100%{transform:translate3d(-15vw,15vh,0) rotate(-38deg) scale(.94);opacity:1}}
+@keyframes a3{0%{transform:translate3d(-7vw,4vh,0) rotate(-4deg) scale(.96);opacity:.82}100%{transform:translate3d(14vw,-15vh,0) rotate(36deg) scale(1.4);opacity:1}}
+@keyframes a4{0%{transform:translate3d(5vw,4vh,0) rotate(4deg) scale(.92);opacity:.82}100%{transform:translate3d(-15vw,-13vh,0) rotate(-42deg) scale(1.4);opacity:1}}
+@keyframes a5{0%{transform:translate3d(-9vw,6vh,0) rotate(-10deg) scale(.86);opacity:.68}100%{transform:translate3d(13vw,-10vh,0) rotate(46deg) scale(1.5);opacity:1}}
 .hero-grid{position:absolute;inset:0;display:grid;grid-template-columns:repeat(4,1fr)}
 .hero-grid span{border-left:1px solid rgba(255,255,255,.06)}
 .hero-grid span:last-child{border-right:1px solid rgba(255,255,255,.06)}
@@ -140,9 +141,8 @@ button{font-family:inherit}
 
 .hero-bottom{display:flex;align-items:center;justify-content:space-between;gap:12px;border-top:1px solid rgba(255,255,255,.12);padding:14px 0 4px;animation:riseIn 1.1s var(--ease) .85s both}
 .hb-left{font-size:10px;letter-spacing:.04em;color:rgba(246,243,236,.8);white-space:nowrap;font-weight:500;text-shadow:0 1px 12px rgba(4,4,8,.6);min-width:0;overflow:hidden;text-overflow:ellipsis}
-.hb-right{display:flex;align-items:center;gap:24px;flex-shrink:0}
-.phone{font-size:12.5px;font-weight:700;letter-spacing:.03em;text-decoration:none;white-space:nowrap;
-  background:linear-gradient(100deg,#FFF0CC,#F2CE86 45%,#E4AE60 73%,#FFE6B5);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hb-right{display:flex;align-items:center;gap:12px;flex-shrink:0}
+.hb-tag{font-size:8px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;white-space:nowrap;color:rgba(246,243,236,.62);text-shadow:0 1px 12px rgba(4,4,8,.6)}
 .scroll-ind{display:flex;flex-direction:column;align-items:center;gap:4px;text-decoration:none;color:var(--ink-faint)}
 .scroll-ind .lbl{font-size:7px;letter-spacing:.26em;font-weight:700}
 .scroll-ind .bar{width:1px;height:20px;background:rgba(255,255,255,.18);position:relative;overflow:hidden}
@@ -150,7 +150,7 @@ button{font-family:inherit}
 @keyframes scrollBar{0%{top:-100%}60%{top:100%}100%{top:100%}}
 @media (min-width:760px){
   .hb-left{font-size:12.5px;letter-spacing:.06em}
-  .phone{font-size:16px}
+  .hb-tag{font-size:11px;letter-spacing:.22em}
   .hb-right{gap:24px}
   .scroll-ind .lbl{font-size:8px}
   .scroll-ind .bar{height:28px}
@@ -295,8 +295,9 @@ button{font-family:inherit}
 .contact-inner{text-align:center;display:flex;flex-direction:column;align-items:center}
 .contact-title{margin:18px 0 0;font-family:var(--serif);font-style:italic;font-weight:500;font-size:clamp(42px,11vw,108px);line-height:1;letter-spacing:-.02em;background:linear-gradient(100deg,#FFF3D6 0%,#F2CE86 26%,#FFB09E 46%,#EB9BE2 62%,#9AAEFF 78%,#86E9E2 92%,#FFE0A3 100%);background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:holoShift 10s linear infinite;padding:0 .06em .08em}
 .contact-kr{margin:16px 0 0;font-size:clamp(16px,3.6vw,24px);font-weight:700;letter-spacing:-.035em;line-height:1.5;color:var(--ink)}
-.contact-cta{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:30px}
-@media (min-width:760px){.contact-cta{gap:13px;margin-top:40px}}
+.contact-cta{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:30px;width:100%;max-width:340px}
+.contact-cta .btn{width:100%}
+@media (min-width:760px){.contact-cta{gap:13px;margin-top:40px;max-width:440px}}
 
 /* ================= FOOTER ================= */
 .footer{border-top:1px solid var(--hair);padding:22px 20px 26px;background:#050508}
@@ -364,6 +365,8 @@ button{font-family:inherit}
 
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important}
+  /* 기기 애니메이션 감소 설정에서도 배경 오로라는 은은하게 계속 유영 */
+  .aurora i{animation-duration:13s!important;animation-iteration-count:infinite!important}
   .marquee-track{animation:none}
   html{scroll-behavior:auto}
 }
@@ -412,7 +415,7 @@ button{font-family:inherit}
     <div class="hero-bottom">
       <span class="hb-left">광고 마케팅 · 원페이지 · 숏폼 · 블로그</span>
       <span class="hb-right">
-        <a class="phone selectable" href="tel:01050412416">010-5041-2416</a>
+        <span class="hb-tag">Brand · Web · Short-form</span>
         <a class="scroll-ind" href="#work" aria-label="아래로 스크롤">
           <span class="lbl">SCROLL</span>
           <span class="bar"></span>
@@ -560,7 +563,7 @@ button{font-family:inherit}
       <h2 class="sec-title">VIP 골드·홀로그램 <em>QR 명함</em></h2>
       <p class="sec-sub">블랙 메탈 위에 금빛과 무지개 홀로그램 라인을 감싼 VIP 명함. 스캔 한 번으로 브랜드의 모든 채널과 연결됩니다.</p>
       <div class="qr-actions">
-        <a class="btn btn-gold" href="tel:01050412416">📞 전화 걸기</a>
+        <a class="btn btn-gold" href="tel:16881825">📞 전화 걸기</a>
         <button class="btn btn-ghost js-copy" type="button">🔗 링크 복사</button>
         <button class="btn btn-ghost" type="button" data-open-qr>🪪 QR 명함 크게 보기</button>
       </div>
@@ -573,7 +576,7 @@ button{font-family:inherit}
         <div class="bc-role">CREATIVE MARKETING STUDIO</div>
         <div class="bc-line"></div>
         <div class="bc-qr"><img src="qr.png" alt="나는단골이다 공식 사이트 QR 코드" width="936" height="936"></div>
-        <div class="bc-phone"><a class="selectable" href="tel:01050412416">010-5041-2416</a></div>
+        <div class="bc-phone"><a class="selectable" href="tel:16881825">1688-1825</a></div>
         <div class="bc-foot"><span>SCAN · QR CARD</span><span>광고 마케팅 · 원페이지 · 숏폼 · 블로그</span></div>
       </div>
     </div>
@@ -587,9 +590,8 @@ button{font-family:inherit}
     <h2 class="contact-title">Let's work together</h2>
     <p class="contact-kr">지금 바로, 단골이 찾아오는 브랜드를 만드세요</p>
     <div class="contact-cta">
-      <a class="btn btn-gold" href="tel:01050412416">📞 010-5041-2416 전화하기</a>
-      <a class="btn btn-ghost" href="sms:01050412416">💬 문자 문의</a>
-      <button class="btn btn-ghost" type="button" data-open-qr>🪪 QR 명함</button>
+      <a class="btn btn-gold" href="tel:16881825">📞 전화 상담</a>
+      <a class="btn btn-ghost" href="sms:16881825">💬 문자 문의</a>
     </div>
   </div>
 </section>
@@ -598,7 +600,7 @@ button{font-family:inherit}
 <footer class="footer">
   <p class="foot-line">
     <span class="fb">나는단골이다 · Creative Marketing Studio</span>
-    <span>| 문의 <a class="selectable" href="tel:01050412416">010-5041-2416</a></span>
+    <span>| 문의 <a class="selectable" href="tel:16881825">1688-1825</a></span>
   </p>
 </footer>
 
@@ -616,8 +618,8 @@ button{font-family:inherit}
       <div class="case-points-head"><span>핵심 전략 4가지</span><b>4 KEY POINTS</b></div>
       <ol class="case-points" id="casePoints"></ol>
       <div class="case-cta">
-        <a class="btn btn-gold" href="tel:01050412416">📞 프로젝트 문의</a>
-        <a class="btn btn-ghost" href="sms:01050412416">💬 문자 상담</a>
+        <a class="btn btn-gold" href="tel:16881825">📞 프로젝트 문의</a>
+        <a class="btn btn-ghost" href="sms:16881825">💬 문자 상담</a>
       </div>
     </div>
   </div>
@@ -636,11 +638,11 @@ button{font-family:inherit}
       <div class="bc-role">CREATIVE MARKETING STUDIO</div>
       <div class="bc-line"></div>
       <div class="bc-qr"><img src="qr.png" alt="나는단골이다 공식 사이트 QR 코드" width="936" height="936"></div>
-      <div class="bc-phone"><a class="selectable" href="tel:01050412416">010-5041-2416</a></div>
+      <div class="bc-phone"><a class="selectable" href="tel:16881825">1688-1825</a></div>
       <div class="bc-foot"><span>SCAN · QR CARD</span><span>광고 마케팅 · 원페이지 · 숏폼 · 블로그</span></div>
     </div>
     <div class="qr-cta">
-      <a class="btn btn-gold" href="tel:01050412416">📞 전화 걸기</a>
+      <a class="btn btn-gold" href="tel:16881825">📞 전화 걸기</a>
       <button class="btn btn-ghost js-copy" type="button">🔗 링크 복사</button>
     </div>
   </div>
@@ -682,23 +684,28 @@ button{font-family:inherit}
     if(!cv) return;
     var ctx = cv.getContext('2d');
     var hero = document.getElementById('top');
-    var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var mq = window.matchMedia ? window.matchMedia('(prefers-reduced-motion: reduce)') : null;
+    var reduce = !!(mq && mq.matches);
     var w = 0, h = 0, dpr = Math.min(window.devicePixelRatio || 1, 2);
-    var parts = [], raf = null;
+    var parts = [], raf = null, frames = 0, last = 0, speed = reduce ? 0.45 : 1;
+    var pointer = { x:-9999, y:-9999, vx:0, vy:0, active:false, t:0 };
+    var LINK_DIST = 96;
     var TONES = [[255,214,128],[255,176,150],[240,160,230],[162,182,255],[130,232,226],[255,236,190]];
 
     function build(){
-      var n = w < 600 ? 44 : (w < 1000 ? 70 : 96);
+      var n = w < 600 ? 64 : (w < 1000 ? 92 : 120);
       parts = [];
       for(var i=0;i<n;i++){
+        var big = Math.random() < 0.18;
         parts.push({
           x: Math.random()*w, y: Math.random()*h,
-          r: Math.random()*1.6 + 0.5,
-          vx: (Math.random()-0.5)*0.18,
-          vy: -(Math.random()*0.24 + 0.05),
+          r: big ? Math.random()*2.2 + 1.7 : Math.random()*1.5 + 0.8,
+          vx: (Math.random()-0.5)*0.62,
+          vy: -(Math.random()*0.72 + 0.24),
           a: Math.random()*Math.PI*2,
-          sp: Math.random()*0.014 + 0.004,
-          tw: Math.random()*0.5 + 0.35,
+          sp: Math.random()*0.045 + 0.02,
+          tw: Math.random()*0.45 + 0.55,
+          glow: 0, pulse: 0,
           c: TONES[(Math.random()*TONES.length)|0]
         });
       }
@@ -708,45 +715,122 @@ button{font-family:inherit}
       cv.width = Math.max(1, Math.round(w*dpr)); cv.height = Math.max(1, Math.round(h*dpr));
       ctx.setTransform(dpr,0,0,dpr,0,0);
       build();
-      if(reduce) render();
+      render();
     }
     function render(){
-      ctx.clearRect(0,0,w,h);
+      /* 이전 프레임을 투명하게 지워 꼬리를 남기고(오로라가 비쳐 보임) 입자는 가산 합성으로 빛나게 */
+      ctx.globalCompositeOperation = 'destination-out';
+      ctx.fillStyle = 'rgba(0,0,0,0.16)';
+      ctx.fillRect(0,0,w,h);
+      ctx.globalCompositeOperation = 'lighter';
+
+      /* 별자리 연결선 */
       for(var i=0;i<parts.length;i++){
         var p = parts[i];
-        var tw = 0.42 + 0.58 * Math.sin(p.a * 1.6);
-        var al = p.tw * tw;
+        for(var j=i+1;j<parts.length;j++){
+          var q = parts[j];
+          var dx = q.x - p.x, dy = q.y - p.y;
+          var d2 = dx*dx + dy*dy;
+          if(d2 < LINK_DIST*LINK_DIST){
+            var la = (1 - Math.sqrt(d2)/LINK_DIST) * 0.26 * Math.min(1, (p.tw + q.tw) * 0.62);
+            if(la > 0.012){
+              ctx.strokeStyle = 'rgba('+p.c[0]+','+p.c[1]+','+p.c[2]+','+la.toFixed(3)+')';
+              ctx.lineWidth = 0.7;
+              ctx.beginPath(); ctx.moveTo(p.x,p.y); ctx.lineTo(q.x,q.y); ctx.stroke();
+            }
+          }
+        }
+      }
+      /* 입자 */
+      for(var i=0;i<parts.length;i++){
+        var p = parts[i];
+        var tw = 0.35 + 0.65 * (0.5 + 0.5*Math.sin(p.a * 1.8));
+        var al = Math.min(1, p.tw * tw + p.glow);
         ctx.beginPath();
-        ctx.fillStyle = 'rgba('+p.c[0]+','+p.c[1]+','+p.c[2]+','+(al*0.16).toFixed(3)+')';
-        ctx.arc(p.x, p.y, p.r*4.6, 0, Math.PI*2); ctx.fill();
+        ctx.fillStyle = 'rgba('+p.c[0]+','+p.c[1]+','+p.c[2]+','+(al*0.30).toFixed(3)+')';
+        ctx.arc(p.x, p.y, p.r*5.2, 0, Math.PI*2); ctx.fill();
         ctx.beginPath();
-        ctx.fillStyle = 'rgba('+p.c[0]+','+p.c[1]+','+p.c[2]+','+(al*0.85).toFixed(3)+')';
+        ctx.fillStyle = 'rgba('+p.c[0]+','+p.c[1]+','+p.c[2]+','+(al*0.95).toFixed(3)+')';
         ctx.arc(p.x, p.y, p.r, 0, Math.PI*2); ctx.fill();
         ctx.beginPath();
-        ctx.fillStyle = 'rgba(255,255,255,'+(al*0.7).toFixed(3)+')';
-        ctx.arc(p.x, p.y, p.r*0.42, 0, Math.PI*2); ctx.fill();
+        ctx.fillStyle = 'rgba(255,255,255,'+(al*0.85).toFixed(3)+')';
+        ctx.arc(p.x, p.y, p.r*0.45, 0, Math.PI*2); ctx.fill();
+        if(p.pulse > 0){
+          ctx.beginPath();
+          ctx.strokeStyle = 'rgba('+p.c[0]+','+p.c[1]+','+p.c[2]+','+(p.pulse*0.5).toFixed(3)+')';
+          ctx.lineWidth = 1;
+          ctx.arc(p.x, p.y, p.r*(3.2 + (1 - p.pulse)*12), 0, Math.PI*2); ctx.stroke();
+        }
       }
+      ctx.globalCompositeOperation = 'source-over';
     }
-    function tick(){
+    function tick(now){
+      now = now || 0;
+      if(!last) last = now;
+      var dt = Math.min(3, Math.max(0.2, (now - last) / 16.667));
+      last = now;
+      var k = dt * speed;
+      frames++;
+      if(pointer.active && (now - pointer.t > 900)){ pointer.active = false; pointer.vx = 0; pointer.vy = 0; }
+      pointer.vx *= Math.pow(0.88, k); pointer.vy *= Math.pow(0.88, k);
       for(var i=0;i<parts.length;i++){
         var p = parts[i];
-        p.a += p.sp;
-        p.x += p.vx + Math.sin(p.a) * 0.22;
-        p.y += p.vy;
-        if(p.y < -12){ p.y = h + 12; p.x = Math.random()*w; }
-        if(p.x < -12) p.x = w + 12;
-        if(p.x > w + 12) p.x = -12;
+        p.a += p.sp * k;
+        p.x += (p.vx + Math.sin(p.a) * 0.55) * k;
+        p.y += p.vy * k;
+        if(pointer.active){
+          var ddx = p.x - pointer.x, ddy = p.y - pointer.y;
+          var dd2 = ddx*ddx + ddy*ddy, R = 130;
+          if(dd2 < R*R){
+            var dd = Math.sqrt(dd2) || 1;
+            var f = 1 - dd/R;
+            p.x += (ddx/dd) * f * 2.6 * k + pointer.vx * f * 0.4;
+            p.y += (ddy/dd) * f * 2.6 * k + pointer.vy * f * 0.4;
+            p.glow = Math.min(0.9, p.glow + f * 0.1 * k);
+          }
+        }
+        p.glow *= Math.pow(0.93, k);
+        if(p.pulse > 0){ p.pulse = Math.max(0, p.pulse - 0.04 * k); }
+        else if(Math.random() < 0.004 * k){ p.pulse = 1; }
+        if(p.y < -18){ p.y = h + 18; p.x = Math.random()*w; }
+        if(p.y > h + 18){ p.y = -18; p.x = Math.random()*w; }
+        if(p.x < -18) p.x = w + 18;
+        if(p.x > w + 18) p.x = -18;
       }
       render();
       raf = requestAnimationFrame(tick);
     }
-    function start(){ if(raf == null && !reduce){ raf = requestAnimationFrame(tick); } }
+    function start(){ if(raf == null){ last = 0; raf = requestAnimationFrame(tick); } }
     function stop(){ if(raf != null){ cancelAnimationFrame(raf); raf = null; } }
+    function onPointer(e){
+      var rect = hero.getBoundingClientRect();
+      var x = e.clientX - rect.left, y = e.clientY - rect.top;
+      if(y < -40 || y > rect.height + 40){ pointer.active = false; return; }
+      if(pointer.active){
+        pointer.vx = Math.max(-16, Math.min(16, x - pointer.x));
+        pointer.vy = Math.max(-16, Math.min(16, y - pointer.y));
+      }
+      pointer.x = x; pointer.y = y; pointer.active = true; pointer.t = (window.performance && performance.now) ? performance.now() : Date.now();
+    }
+    window.addEventListener('pointermove', onPointer, {passive:true});
+    if(!window.PointerEvent){ window.addEventListener('touchmove', function(e){ if(e.touches && e.touches[0]) onPointer(e.touches[0]); }, {passive:true}); }
+    if(mq){
+      var onMq = function(){ reduce = !!mq.matches; speed = reduce ? 0.45 : 1; };
+      if(mq.addEventListener) mq.addEventListener('change', onMq); else if(mq.addListener) mq.addListener(onMq);
+    }
 
     size();
     start();
     var rz; window.addEventListener('resize', function(){ clearTimeout(rz); rz = setTimeout(size, 160); });
     document.addEventListener('visibilitychange', function(){ if(document.hidden){ stop(); } else { start(); } });
+    /* 검수용 상태 노출 (화면 표시 없음) */
+    window.__fxDebug = function(){
+      var sx = 0, sy = 0;
+      for(var i=0;i<parts.length;i++){ sx += parts[i].x; sy += parts[i].y; }
+      return { frames: frames, count: parts.length, speed: speed, reduce: reduce,
+               sumX: Math.round(sx*100)/100, sumY: Math.round(sy*100)/100,
+               sample: parts.slice(0,4).map(function(p){ return { x: Math.round(p.x*100)/100, y: Math.round(p.y*100)/100 }; }) };
+    };
   })();
 
   /* ---------- case study data ---------- */
