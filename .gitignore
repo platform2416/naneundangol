@@ -1,5 +1,12 @@
 verify.py
 make_qr.py
+verify_live.py
 *.png.tmp
 local-*.png
 crop-*.png
+_local*.png
+_hero*.png
+_hero*.jpg
+_buf.png
+_verify.*
+_server.pid
