@@ -1,0 +1,5 @@
+verify.py
+make_qr.py
+*.png.tmp
+local-*.png
+crop-*.png
