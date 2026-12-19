@@ -1,0 +1,34 @@
+{
+  "name": "나는단골이다",
+  "short_name": "나는단골이다",
+  "description": "단골을 만드는 브랜드 경험 — 광고 마케팅 · 원페이지 · 숏폼 · 블로그 · 카드뉴스. 실전 마케팅 스튜디오.",
+  "lang": "ko",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "id": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "theme_color": "#06060A",
+  "background_color": "#06060A",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

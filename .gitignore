@@ -10,3 +10,9 @@ _hero*.jpg
 _buf.png
 _verify.*
 _server.pid
+_chk*.png
+check_mobile.py
+test_zoomguard.py
+test_inquiry.py
+shot_review.py
+make_icons.py
