@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
 <meta name="theme-color" content="#06060A">
 <meta name="description" content="나는단골이다 — 단골을 만드는 브랜드 경험. 광고 마케팅 · 원페이지 · 숏폼 · 블로그. 브랜드의 첫인상을 단골로 바꾸는 크리에이티브 스튜디오.">
-<title>나는단골이다 | 실전 마케팅 스튜디오</title>
+<title>나는단골이다 | 마케팅 스튜디오</title>
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="manifest" href="manifest.json">
 <meta name="mobile-web-app-capable" content="yes">
@@ -54,7 +54,7 @@ a{color:inherit}
 button{font-family:inherit}
 a,button,.btn,[role="button"]{touch-action:manipulation}
 /* 제목·큰 글자는 좌우로 넘치지 않게 */
-h1,h2,h3,.hero-title,.sec-title,.contact-title,.contact-kr,.bc-name,.bc-phone,.bc-foot{word-break:keep-all;overflow-wrap:break-word;max-width:100%}
+h1,h2,h3,.hero-title,.sec-title,.bc-name,.bc-phone,.bc-foot{word-break:keep-all;overflow-wrap:break-word;max-width:100%}
 ::selection{background:rgba(255,214,128,.3);color:#fff}
 .serif{font-family:var(--serif);font-weight:600;letter-spacing:-.01em}
 .holo-text{background:var(--holo);background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:holoShift 9s linear infinite}
@@ -78,17 +78,9 @@ h1,h2,h3,.hero-title,.sec-title,.contact-title,.contact-kr,.bc-name,.bc-phone,.b
 .brand{display:flex;align-items:center;text-decoration:none;flex-shrink:0}
 .brand-name{font-size:16px;font-weight:800;letter-spacing:-.02em;white-space:nowrap;
   background:linear-gradient(100deg,#FFF3D6,#F2CE86 42%,#E3A857 72%,#FFE9BC);-webkit-background-clip:text;background-clip:text;color:transparent}
-.nav-links{display:flex;align-items:center;gap:2px;padding:3px;border:1px solid rgba(255,255,255,.13);border-radius:999px;background:rgba(255,255,255,.025)}
-.nav-links a{display:flex;align-items:center;justify-content:center;min-width:42px;padding:7px 8px;border-radius:999px;text-decoration:none;line-height:1.1;transition:background .3s var(--ease),color .3s}
-.nav-links .nl{font-size:12px;font-weight:700;letter-spacing:.02em;color:var(--ink);white-space:nowrap}
-.nav-links a:hover,.nav-links a:focus-visible{background:rgba(255,214,128,.14);outline:none}
-.nav-links a:hover .nl{color:var(--gold)}
 @media (min-width:760px){
   .nav-inner{padding:14px 36px}
   .brand-name{font-size:20px}
-  .nav-links{gap:4px;padding:4px}
-  .nav-links a{padding:8px 20px;min-width:0}
-  .nav-links .nl{font-size:14px;letter-spacing:.04em}
 }
 
 /* ================= HERO ================= */
@@ -127,11 +119,6 @@ h1,h2,h3,.hero-title,.sec-title,.contact-title,.contact-kr,.bc-name,.bc-phone,.b
 
 .hero-inner{position:relative;z-index:2;width:100%;max-width:1280px;margin:0 auto;display:flex;flex-direction:column;justify-content:space-between;flex:1;padding:92px 0 18px}
 @media (min-width:760px){.hero-inner{padding:128px 0 26px}}
-.hero-tag{display:flex;align-items:center;gap:10px;margin:0;font-size:10.5px;font-weight:700;letter-spacing:.16em;color:rgba(255,252,244,.9);text-shadow:0 2px 16px rgba(4,4,8,.45);animation:riseIn 1s var(--ease) .1s both}
-@media (min-width:760px){.hero-tag{font-size:13px;letter-spacing:.22em}}
-.hero-tag .pulse{width:6px;height:6px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 0 rgba(255,206,130,.7);animation:pulse 2.4s ease-out infinite;flex-shrink:0}
-@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(255,206,130,.65)}70%{box-shadow:0 0 0 10px rgba(255,206,130,0)}100%{box-shadow:0 0 0 0 rgba(255,206,130,0)}}
-
 .hero-mid{padding:8px 0}
 .hero-title{margin:0;font-family:var(--sans);font-weight:900;line-height:1.08;letter-spacing:-.05em;text-transform:none;text-shadow:0 6px 40px rgba(0,0,0,.35)}
 .ht-line{display:flex;flex-wrap:wrap;align-items:baseline;column-gap:.16em;row-gap:0}
@@ -249,8 +236,6 @@ h1,h2,h3,.hero-title,.sec-title,.contact-title,.contact-kr,.bc-name,.bc-phone,.b
 .qr-layout{display:grid;grid-template-columns:1fr;gap:40px;align-items:center}
 @media (min-width:920px){.qr-layout{grid-template-columns:1.05fr .95fr;gap:64px}}
 .qr-copy .sec-sub{max-width:460px}
-.qr-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
-@media (min-width:760px){.qr-actions{gap:12px;margin-top:34px}}
 
 .bizcard{
   position:relative;width:100%;max-width:min(356px,100%);margin:0 auto;padding:24px 22px 20px;border-radius:26px;overflow:hidden;isolation:isolate;
@@ -263,9 +248,7 @@ h1,h2,h3,.hero-title,.sec-title,.contact-title,.contact-kr,.bc-name,.bc-phone,.b
 @keyframes sheen{0%{transform:translateX(-55%)}55%,100%{transform:translateX(55%)}}
 .bizcard::after{content:"";position:absolute;inset:9px;border-radius:18px;border:1px solid rgba(255,255,255,.07);pointer-events:none}
 .bc-top{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:9px;font-weight:800;letter-spacing:.1em;color:rgba(243,239,230,.62)}
-.bc-vip{font-family:var(--sans);font-style:normal;font-weight:800;font-size:10px;letter-spacing:.03em;background:var(--holo);background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:holoShift 8s linear infinite;white-space:nowrap}
 .bc-name{margin:18px 0 4px;font-family:var(--serif);font-weight:600;font-size:38px;line-height:1.05;letter-spacing:-.01em;background:linear-gradient(100deg,#FFF3D6 0%,#F2CE86 34%,#F7B8D8 62%,#B9C4FF 82%,#9FE9E3 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
-.bc-role{font-size:9px;font-weight:700;letter-spacing:.18em;color:var(--ink-dim)}
 .bc-line{height:1px;margin:16px 0 18px;background:var(--holo);background-size:200% 100%;opacity:.65;animation:holoShift 8s linear infinite}
 .bc-qr{width:min(196px,52vw);aspect-ratio:1/1;margin:0 auto;background:#FFFFFF;border-radius:16px;padding:9px;box-shadow:0 16px 44px -16px rgba(0,0,0,.9),0 0 0 1px rgba(255,214,128,.4)}
 .bc-qr img{width:100%;height:100%;display:block;border-radius:8px}
@@ -280,20 +263,6 @@ h1,h2,h3,.hero-title,.sec-title,.contact-title,.contact-kr,.bc-name,.bc-phone,.b
 .btn-gold:hover,.btn-gold:focus-visible{transform:translateY(-2px);box-shadow:0 20px 46px -14px rgba(255,196,110,.8);outline:none}
 .btn-ghost{color:var(--ink);background:rgba(255,255,255,.035);border-color:rgba(255,255,255,.2);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
 .btn-ghost:hover,.btn-ghost:focus-visible{border-color:rgba(255,214,128,.65);background:rgba(255,214,128,.09);transform:translateY(-2px);outline:none}
-
-/* ================= CONTACT ================= */
-#contact{position:relative;overflow:hidden;border-top:1px solid rgba(255,255,255,.05);padding-bottom:clamp(64px,9vw,120px)}
-#contact::before{content:"";position:absolute;left:50%;bottom:-42%;width:96vmax;height:70vmax;transform:translateX(-50%);background:
-  radial-gradient(ellipse at 36% 62%,rgba(255,192,104,.4),transparent 56%),
-  radial-gradient(ellipse at 68% 52%,rgba(236,150,228,.3),transparent 58%),
-  radial-gradient(ellipse at 54% 74%,rgba(112,210,255,.26),transparent 58%);
-  filter:blur(30px);pointer-events:none}
-.contact-inner{text-align:center;display:flex;flex-direction:column;align-items:center}
-.contact-title{margin:18px 0 0;font-family:var(--sans);font-style:normal;font-weight:900;font-size:clamp(30px,8.6vw,64px);line-height:1.16;letter-spacing:-.045em;background:linear-gradient(100deg,#FFF3D6 0%,#F2CE86 26%,#FFB09E 46%,#EB9BE2 62%,#9AAEFF 78%,#86E9E2 92%,#FFE0A3 100%);background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:holoShift 10s linear infinite;padding:0 .06em .1em}
-.contact-kr{margin:16px 0 0;font-size:clamp(16px,3.6vw,24px);font-weight:700;letter-spacing:-.035em;line-height:1.5;color:var(--ink)}
-.contact-cta{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:30px;width:100%;max-width:340px}
-.contact-cta .btn{width:100%}
-@media (min-width:760px){.contact-cta{gap:13px;margin-top:40px;max-width:440px}}
 
 /* ================= INQUIRY (비밀글 문의) ================= */
 #inquiry{position:relative;border-top:1px solid rgba(255,255,255,.05);background:
@@ -407,8 +376,6 @@ h1,h2,h3,.hero-title,.sec-title,.contact-title,.contact-kr,.bc-name,.bc-phone,.b
 .qr-panel{padding:14px 16px 22px;text-align:center}
 @media (min-width:760px){.qr-panel{padding:16px 28px 28px}}
 .sheet-kicker{margin:6px 0 16px;font-size:11px;font-weight:800;letter-spacing:.12em;color:var(--gold)}
-.qr-cta{display:flex;justify-content:center;flex-wrap:wrap;gap:10px;margin-top:20px}
-.qr-cta .btn{flex:1 1 130px;max-width:220px}
 
 /* ================= TOAST ================= */
 .toast{position:fixed;left:50%;bottom:26px;z-index:120;max-width:calc(100vw - 32px);transform:translate(-50%,18px);opacity:0;pointer-events:none;padding:12px 20px;border-radius:999px;font-size:12.5px;font-weight:700;color:#160E04;background:linear-gradient(100deg,#FFE9B8,#F2C36E 46%,#FFD796);box-shadow:0 18px 44px -14px rgba(255,196,110,.75);transition:opacity .35s var(--ease),transform .35s var(--ease)}
@@ -431,12 +398,6 @@ h1,h2,h3,.hero-title,.sec-title,.contact-title,.contact-kr,.bc-name,.bc-phone,.b
     <a class="brand" href="#top" aria-label="나는단골이다 홈">
       <span class="brand-name">나는단골이다</span>
     </a>
-    <nav class="nav-links" aria-label="주요 메뉴">
-      <a href="#work"><span class="nl">사례</span></a>
-      <a href="#about"><span class="nl">소개</span></a>
-      <a href="#qr"><span class="nl">명함</span></a>
-      <a href="#inquiry"><span class="nl">문의</span></a>
-    </nav>
   </div>
 </header>
 
@@ -453,8 +414,6 @@ h1,h2,h3,.hero-title,.sec-title,.contact-title,.contact-kr,.bc-name,.bc-phone,.b
   </div>
 
   <div class="hero-inner">
-    <p class="hero-tag"><span class="pulse"></span>실전 마케팅 스튜디오</p>
-
     <div class="hero-mid">
       <h1 class="hero-title">
         <span class="ht-line l1"><span class="ht-word">단골을</span><span class="ht-word">만드는</span></span>
@@ -475,19 +434,17 @@ h1,h2,h3,.hero-title,.sec-title,.contact-title,.contact-kr,.bc-name,.bc-phone,.b
   <div class="marquee-track">
     <div class="marquee-group">
       <span class="item fill">단골을 만드는 기술</span><span class="prism"></span>
-      <span class="item outline">1,000만 원급 퀄리티</span><span class="prism"></span>
-      <span class="item fill">원페이지</span><span class="prism"></span>
-      <span class="item outline">숏폼</span><span class="prism"></span>
-      <span class="item fill">카드뉴스</span><span class="prism"></span>
-      <span class="item outline">블로그</span><span class="prism"></span>
+      <span class="item outline">원페이지</span><span class="prism"></span>
+      <span class="item fill">숏폼</span><span class="prism"></span>
+      <span class="item outline">카드뉴스</span><span class="prism"></span>
+      <span class="item fill">블로그</span><span class="prism"></span>
     </div>
     <div class="marquee-group">
       <span class="item fill">단골을 만드는 기술</span><span class="prism"></span>
-      <span class="item outline">1,000만 원급 퀄리티</span><span class="prism"></span>
-      <span class="item fill">원페이지</span><span class="prism"></span>
-      <span class="item outline">숏폼</span><span class="prism"></span>
-      <span class="item fill">카드뉴스</span><span class="prism"></span>
-      <span class="item outline">블로그</span><span class="prism"></span>
+      <span class="item outline">원페이지</span><span class="prism"></span>
+      <span class="item fill">숏폼</span><span class="prism"></span>
+      <span class="item outline">카드뉴스</span><span class="prism"></span>
+      <span class="item fill">블로그</span><span class="prism"></span>
     </div>
   </div>
 </div>
@@ -497,7 +454,6 @@ h1,h2,h3,.hero-title,.sec-title,.contact-title,.contact-kr,.bc-name,.bc-phone,.b
   <div class="wrap">
     <header class="sec-head reveal">
       <div class="sec-eyebrow"><span class="num">01</span><span class="line"></span><span>포트폴리오</span></div>
-      <h2 class="sec-title">실제 제작 <em>사례</em></h2>
       <p class="sec-sub">브랜드의 인상을 단골로 바꾼 네 가지 작업. 카드를 눌러 케이스 스터디를 확인하세요.</p>
     </header>
 
@@ -609,19 +565,14 @@ h1,h2,h3,.hero-title,.sec-title,.contact-title,.contact-kr,.bc-name,.bc-phone,.b
   <div class="wrap qr-layout">
     <div class="qr-copy reveal">
       <div class="sec-eyebrow"><span class="num">03</span><span class="line"></span><span>모바일 명함</span></div>
-      <h2 class="sec-title">골드·홀로그램 <em>QR 명함</em></h2>
-      <p class="sec-sub">블랙 메탈 위에 금빛과 무지개 홀로그램 라인을 감싼 하이엔드 명함. 스캔 한 번으로 브랜드의 모든 채널과 연결됩니다.</p>
-      <div class="qr-actions">
-        <a class="btn btn-gold" href="tel:16881825">📞 전화 걸기</a>
-        <button class="btn btn-ghost js-install" type="button">📲 바로가기 설치</button>
-      </div>
+      <h2 class="sec-title">QR <em>명함</em></h2>
+      <p class="sec-sub">스캔 한 번으로 브랜드의 모든 채널과 연결됩니다.</p>
     </div>
 
     <div class="reveal">
       <div class="bizcard" id="qrCard">
-        <div class="bc-top"><span>마케팅 스튜디오</span><span class="bc-vip">골드 · 홀로그램</span></div>
+        <div class="bc-top"><span>마케팅 스튜디오</span></div>
         <div class="bc-name">나는단골이다</div>
-        <div class="bc-role">실전 마케팅 스튜디오</div>
         <div class="bc-line"></div>
         <div class="bc-qr"><img src="qr.png" alt="나는단골이다 공식 사이트 QR 코드" width="936" height="936"></div>
         <div class="bc-phone"><a class="selectable" href="tel:16881825">1688-1825</a></div>
@@ -664,19 +615,6 @@ h1,h2,h3,.hero-title,.sec-title,.contact-title,.contact-kr,.bc-name,.bc-phone,.b
   </div>
 </section>
 
-<!-- ================= CONTACT ================= -->
-<section class="section" id="contact">
-  <div class="wrap contact-inner reveal">
-    <div class="sec-eyebrow center"><span class="num">05</span><span class="line"></span><span>상담 문의</span><span class="line"></span></div>
-    <h2 class="contact-title">지금 바로 시작하세요</h2>
-    <p class="contact-kr">단골이 찾아오는 브랜드를 함께 만듭니다</p>
-    <div class="contact-cta">
-      <a class="btn btn-gold" href="tel:16881825">📞 전화 상담</a>
-      <a class="btn btn-ghost" href="sms:16881825">💬 문자 문의</a>
-    </div>
-  </div>
-</section>
-
 <!-- ================= FOOTER ================= -->
 <footer class="footer">
   <p class="foot-line">
@@ -708,23 +646,19 @@ h1,h2,h3,.hero-title,.sec-title,.contact-title,.contact-kr,.bc-name,.bc-phone,.b
 </div>
 
 <!-- ================= QR SHEET ================= -->
-<div class="sheet" id="qrSheet" aria-hidden="true" role="dialog" aria-modal="true" aria-label="골드·홀로그램 QR 명함">
+<div class="sheet" id="qrSheet" aria-hidden="true" role="dialog" aria-modal="true" aria-label="QR 명함">
   <div class="sheet-backdrop" data-close></div>
   <div class="sheet-panel qr-panel" role="document">
     <div class="sheet-bar"><button class="sheet-close" type="button" aria-label="닫기" data-close>✕</button></div>
     <div class="sheet-grab" aria-hidden="true"></div>
-    <p class="sheet-kicker">골드 · 홀로그램 QR 명함</p>
+    <p class="sheet-kicker">QR 명함</p>
     <div class="bizcard">
-      <div class="bc-top"><span>마케팅 스튜디오</span><span class="bc-vip">골드 · 홀로그램</span></div>
+      <div class="bc-top"><span>마케팅 스튜디오</span></div>
       <div class="bc-name">나는단골이다</div>
-      <div class="bc-role">실전 마케팅 스튜디오</div>
       <div class="bc-line"></div>
       <div class="bc-qr"><img src="qr.png" alt="나는단골이다 공식 사이트 QR 코드" width="936" height="936"></div>
       <div class="bc-phone"><a class="selectable" href="tel:16881825">1688-1825</a></div>
       <div class="bc-foot"><span>QR 스캔</span><span>광고 마케팅 · 원페이지 · 숏폼 · 블로그</span></div>
-    </div>
-    <div class="qr-cta">
-      <a class="btn btn-gold" href="tel:16881825">📞 전화 걸기</a>
     </div>
   </div>
 </div>
@@ -1206,6 +1140,12 @@ h1,h2,h3,.hero-title,.sec-title,.contact-title,.contact-kr,.bc-name,.bc-phone,.b
       return d.getFullYear() + '.' + pad(d.getMonth() + 1) + '.' + pad(d.getDate());
     }
     function esc(s){ return String(s).replace(/[&<>"']/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]; }); }
+    /* 성함 마스킹 — 비밀번호 입력 전에는 맨 뒤 한 글자만 보이게 (홍길동→**동, 김수→*수, 1글자→*) */
+    function maskName(s){
+      var a = Array.from(String(s || '').trim());
+      if(a.length <= 1) return '*';
+      return new Array(a.length).join('*') + a[a.length - 1];
+    }
 
     function render(){
       var arr = load();
@@ -1219,7 +1159,7 @@ h1,h2,h3,.hero-title,.sec-title,.contact-title,.contact-kr,.bc-name,.bc-phone,.b
         var li = document.createElement('li');
         var btn = document.createElement('button');
         btn.type = 'button'; btn.className = 'inq-item'; btn.dataset.id = it.id;
-        btn.innerHTML = '<span class="inq-item-t">🔒 ' + esc(it.name) + '님의 상담 문의입니다</span><span class="inq-item-d">' + esc(fmtDate(it.createdAt)) + '</span>';
+        btn.innerHTML = '<span class="inq-item-t">🔒 ' + esc(maskName(it.name)) + '님의 상담 문의입니다</span><span class="inq-item-d">' + esc(fmtDate(it.createdAt)) + '</span>';
         btn.addEventListener('click', function(){ askPassword(it.id); });
         li.appendChild(btn); listEl.appendChild(li);
       });
@@ -1232,7 +1172,7 @@ h1,h2,h3,.hero-title,.sec-title,.contact-title,.contact-kr,.bc-name,.bc-phone,.b
     function askPassword(id){
       var it = findById(id); if(!it) return;
       currentId = id;
-      sheetName.textContent = it.name;
+      sheetName.textContent = maskName(it.name);
       sheetDate.textContent = fmtDate(it.createdAt) + ' 등록';
       pwInput.value = ''; errEl.textContent = '';
       lockStep.hidden = false; openStep.hidden = true;
